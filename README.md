@@ -6,6 +6,52 @@ Svelte 5 flat Swiss editorial and kinetic ASCII UI component library (`@k0maru/t
 - [Agent Reference (`llms.txt`)](public/llms.txt)
 - Languages: [English](README.md) | [简体中文](README_zh.md)
 
+<p align="center">
+  <a href="https://k0maru.github.io/terra-ui/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark-en.png" />
+      <source media="(prefers-color-scheme: light)" srcset="docs/assets/hero-light-en.png" />
+      <img src="docs/assets/hero-dark-en.png" alt="Terra-UI — Flat Swiss Editorial & Kinetic ASCII Svelte 5 UI" width="100%" />
+    </picture>
+  </a>
+</p>
+
+---
+
+## Preview
+
+### Kinetic Motion & Interaction
+
+Real-time 3D-to-ASCII butterfly rendering, KPI spring counters, `withViewTransition` theme/mode sweeps, inverted `clip-path` specimen lens, and spring chart crosshairs:
+
+<p align="center">
+  <a href="https://k0maru.github.io/terra-ui/">
+    <img src="docs/assets/preview-motion.webp" alt="Terra-UI Kinetic Motion and Interaction Demo" width="100%" />
+  </a>
+</p>
+
+### Dark (Ink) × Light (Paper)
+
+| Dark Mode (`Ink`) | Light Mode (`Paper`) |
+| :---: | :---: |
+| ![Terra-UI Dark Mode Hero](docs/assets/hero-dark-en.png) | ![Terra-UI Light Mode Hero](docs/assets/hero-light-en.png) |
+
+### Calibrated Pigment Matrix (4 Themes)
+
+| `vermilion` · Mineral Gray × Vermilion | `viridian` · Stone Gray × Oxide Viridian |
+| :---: | :---: |
+| ![Vermilion Theme](docs/assets/theme-vermilion.png) | ![Viridian Theme](docs/assets/theme-viridian.png) |
+| `cyanotype` · Silver Blueprint × Prussian Blue | `citron` · Carbon Ink × Acid Citron |
+| ![Cyanotype Theme](docs/assets/theme-cyanotype.png) | ![Citron Theme](docs/assets/theme-citron.png) |
+
+### Interactive Specimens, Charts & Docs
+
+| Component Index & `TerraVernierMeter` | Observability Charts (Dark · `vermilion`) |
+| :---: | :---: |
+| ![Component Index and Vernier Meter](docs/assets/section-specimens.png) | ![Observability Charts Dark](docs/assets/section-charts.png) |
+| Bar Comparison Pin (Light · `cyanotype`) | Built-in Docs & Split Playground |
+| ![Observability Charts Light](docs/assets/section-charts-light.png) | ![Interactive Docs and Playground](docs/assets/section-docs.png) |
+
 ---
 
 ## Core Design
