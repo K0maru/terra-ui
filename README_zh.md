@@ -6,6 +6,52 @@
 - [AI / Agent 规格索引（`llms.txt`）](public/llms.txt)
 - 语言：[English](README.md) | [简体中文](README_zh.md)
 
+<p align="center">
+  <a href="https://k0maru.github.io/terra-ui/">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="docs/assets/hero-dark-zh.png" />
+      <source media="(prefers-color-scheme: light)" srcset="docs/assets/hero-light-zh.png" />
+      <img src="docs/assets/hero-dark-zh.png" alt="Terra-UI — 平面瑞士编辑部与动态字符 Svelte 5 UI 组件库" width="100%" />
+    </picture>
+  </a>
+</p>
+
+---
+
+## 视觉预览
+
+### 动态交互预览
+
+实时 3D 凤蝶字符化渲染、临界阻尼 KPI 滚表、`withViewTransition` 主题与深浅切换、`clip-path` 反色透镜索引以及弹簧图表准星：
+
+<p align="center">
+  <a href="https://k0maru.github.io/terra-ui/">
+    <img src="docs/assets/preview-motion.webp" alt="Terra-UI 动态交互与动效预览" width="100%" />
+  </a>
+</p>
+
+### 深色（炭墨）× 浅色（纸白）
+
+| 深色模式（`Ink`） | 浅色模式（`Paper`） |
+| :---: | :---: |
+| ![Terra-UI 深色模式首屏](docs/assets/hero-dark-zh.png) | ![Terra-UI 浅色模式首屏](docs/assets/hero-light-zh.png) |
+
+### 四套矿物颜料主题矩阵
+
+| `vermilion` · 建筑冷灰 × 朱砂 | `viridian` · 矿石青灰 × 氧化铬绿 |
+| :---: | :---: |
+| ![朱砂主题预览](docs/assets/theme-vermilion.png) | ![铬绿主题预览](docs/assets/theme-viridian.png) |
+| `cyanotype` · 制图冷银 × 普鲁士蓝 | `citron` · 纯炭墨 × 冷酸性柠 |
+| ![普鲁士蓝主题预览](docs/assets/theme-cyanotype.png) | ![酸性柠主题预览](docs/assets/theme-citron.png) |
+
+### 交互标本、图表与组件文档
+
+| 组件索引与 `TerraVernierMeter` 卡尺 | 可观测图表（深色 · `vermilion`） |
+| :---: | :---: |
+| ![组件索引与卡尺控件](docs/assets/section-specimens.png) | ![可观测图表深色模式](docs/assets/section-charts.png) |
+| 柱状参考对比（浅色 · `cyanotype`） | 内置文档与双栏演练场 |
+| ![可观测图表浅色对比模式](docs/assets/section-charts-light.png) | ![内置组件文档与源码演练场](docs/assets/section-docs.png) |
+
 ---
 
 ## 设计与架构
